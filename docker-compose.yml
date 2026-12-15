@@ -1,0 +1,6 @@
+services:
+  mock-biller:
+    image: fos5/billafrique-mock-biller:1.0
+    container_name: mock-biller
+    ports:
+      - "8089:8080"
