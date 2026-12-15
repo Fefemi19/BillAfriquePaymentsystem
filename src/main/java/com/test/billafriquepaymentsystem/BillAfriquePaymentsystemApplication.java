@@ -14,6 +14,7 @@ public class BillAfriquePaymentsystemApplication {
 
     @Bean
     CommandLineRunner startupMessage() {
-        return args -> System.out.println("Service up and running");
+        return args ->
+                System.out.println("[[[Service up and running]]]");
     }
 }
