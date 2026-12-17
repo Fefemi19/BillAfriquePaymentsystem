@@ -12,4 +12,5 @@ public record ApiResponse<T>(String status, int statusCode, String message, T da
     public static <T> ApiResponse<T> failed(int statusCode, String message) {
         return new ApiResponse<>(FAILED, statusCode, message, null);
     }
+
 }
